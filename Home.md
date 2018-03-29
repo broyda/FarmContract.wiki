@@ -7,6 +7,11 @@ List of softwares
 
 **Get Ethers:** rinkeby-faucet.com 
 
+**Get More Ethers** 
+Steps:
+Create a new Google Plus post (add your Metamask account id)
+Paste that link in https://faucet.rinkeby.io/
+
 New version of web 3 with the provider from Metamask
 
 **Dashboard**: https://www.rinkeby.io/#stats 
