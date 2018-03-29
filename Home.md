@@ -3,17 +3,17 @@ Welcome to the FarmContract wiki!
 List of softwares
 ***
 
-Metamask
+**Metamask**
 
-Get Ethers: rinkeby-faucet.com 
+**Get Ethers:** rinkeby-faucet.com 
 
 New version of web 3 with the provider from Metamask
 
-Dashboard: https://www.rinkeby.io/#stats 
+**Dashboard**: https://www.rinkeby.io/#stats 
 
-Remix Solidity IDE
+**Remix Solidity IDE**
 
-Provider
+**Provider**
 
 Ethereum Unit Converter
 https://etherconverter.online/
