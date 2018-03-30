@@ -18,6 +18,7 @@ New version of web 3 with the provider from Metamask
 
 **Youtube videos on state stored on Ethereum**
 https://www.youtube.com/watch?v=uOL26c1Qu5U&index=47&list=WL&t=1s
+
 https://www.youtube.com/watch?v=gjwr-7PgpN8&index=51&list=WL&t=0s
 
 **Remix Solidity IDE**
